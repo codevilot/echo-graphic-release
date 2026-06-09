@@ -1,3 +1,4 @@
+release_repo_url: https://github.com/codevilot/echo-graphic-release.git
 tracks:
   humble:
     actions:
