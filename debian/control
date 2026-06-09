@@ -1,0 +1,12 @@
+Source: ros-jazzy-echo-graphic
+Section: misc
+Priority: optional
+Maintainer: "Namheon Baek" <7nbaek@gmail.com>
+Build-Depends: debhelper (>= 9.0.0), ros-jazzy-ament-cmake, ros-jazzy-rclcpp, ros-jazzy-sensor-msgs, ros-jazzy-ros-workspace
+Homepage: https://index.ros.org/p/echo_graphic/#jazzy
+Standards-Version: 3.9.2
+
+Package: ros-jazzy-echo-graphic
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, chafa, ros-jazzy-rclcpp, ros-jazzy-sensor-msgs, ros-jazzy-ros-workspace
+Description: ROS 2 terminal viewer for Image, CompressedImage, LaserScan, and JointState topics
