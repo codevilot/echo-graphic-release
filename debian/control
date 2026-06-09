@@ -1,0 +1,12 @@
+Source: ros-humble-ros2-echo-graphic
+Section: misc
+Priority: optional
+Maintainer: "Namheon Baek" <7nbaek@gmail.com>
+Build-Depends: debhelper (>= 9.0.0), ros-humble-ament-cmake, ros-humble-rclcpp, ros-humble-sensor-msgs, ros-humble-ros-workspace
+Homepage: https://index.ros.org/p/ros2_echo_graphic/#humble
+Standards-Version: 3.9.2
+
+Package: ros-humble-ros2-echo-graphic
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-humble-rclcpp, ros-humble-sensor-msgs, ros-humble-ros-workspace
+Description: ROS 2 terminal viewer for Image, CompressedImage, LaserScan, and JointState topics
